@@ -4,7 +4,7 @@ This wiki page explains how to use the radio, when programmed with the RescueOps
 
 > Note: ● long push, ○ short push
 
-![K5_desc](https://github.com/user-attachments/assets/a47000b2-f53f-470d-a6b2-144ad67a59a8)
+![K5_desc](https://github.com/user-attachments/assets/82956285-1a2e-4769-957b-cc4be49cff85)
 
 Change channel either by ○ pushing the `^` and `v` button or by setting the channel number with the ○ keyboard buttons.
 
@@ -34,10 +34,10 @@ By ● long pushing the `M` button you can set the radio to *single* or *dual* r
 
 In single mode, the radio receives only from one channel. That only channel is shown on the screen. If you ○ push the `PTT` button, the radio transmits to that same channel.
 
-![K5_single_RX_desc](https://github.com/user-attachments/assets/23c5a8aa-e7da-44e6-81a8-630fbb2a25b1)
+![K5_single_RX](https://github.com/user-attachments/assets/e025c881-e4d5-4d3b-bab6-3eea34cf72f3)
 
 ### Dual RX mode
 
 In dual mode, two channels are shown on the screen. The radio receives from both channels. You can swap the transmitting channel by ● long pushing the `2 A/B` button of the keyboard. If you ○ push the `PTT` button, the radio transmits to the selected channel.
 
-![K5_dual_RX_desc](https://github.com/user-attachments/assets/b72fab83-9ac6-4417-b05c-0f9e45de977e)
+![K5_dual_RX](https://github.com/user-attachments/assets/9b6721b8-af15-435b-9d20-187c5c630310)
