@@ -17,10 +17,6 @@ We choose the following hardware:
  * Baofeng UV-5R waterproof speaker microphone [here](https://www.aliexpress.com/item/1005007039731063.html?spm=a2g0o.order_list.order_list_main.5.4fce3696aP052f&gatewayAdapt=glo2ita)  at ~€5
  * Baofeng UV-5R programming cable at ~€5.
 
-<img src="https://github.com/user-attachments/assets/09d09d3f-46fd-4a37-b313-ff3cbdcf23c9" width="100">
-<img src="https://github.com/user-attachments/assets/c9c57c09-4e13-4dd5-86e6-92429b8a7aeb" width="200">
-<img src="https://github.com/user-attachments/assets/1cf33401-d3f0-4e69-b977-4910134c6033" width="200">
-
 > The best source of detailed information on these radios is this: [Quansheng_UV-K5_Wiki](https://github.com/ludwich66/Quansheng_UV-K5_Wiki)
 
 ### Replacement batteries
