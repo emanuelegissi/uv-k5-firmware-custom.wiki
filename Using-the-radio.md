@@ -12,7 +12,7 @@ This wiki page explains how to use the radio, when programmed with the RescueOps
 | Change channel | Either ○ push the `^` and `v` buttons, or set the channel number with the ○ keyboard buttons.|
 | Lock keyboard  | ● long push the `F # 🗝` button of the keyboard. |
 | Flashlight     | ○ short push  the lateral `F1` button to cycle between flashlight states. |
-| Set TX power boost | ● long push the lateral `F1` button to *temporarily* rise the radio transmitting power to the 5W maximum. After channel change, the setting is reset to the default. |
+| Boost TX power | ● long push the lateral `F1` button to *temporarily* rise the radio transmitting power to the 5W maximum. After channel change, the setting is reset to the default. |
 | Set direct TX      | If a repeated channel is selected, a `-` or a `+` symbol is displayed under the channel name. If you need to bypass the repeater and have a direct communication, ● long push the lateral `F2` button to *temporarily* set a direct communication without repeater on the selected channel. A `D` symbol appears under the channel name. After channel change, the setting is reset to the default. |
 | Set single or dual RX | ● long push the `M` button to set the radio to *single* or *dual* reception mode. |
 | Swap TX channel | ● long push the `2 A/B` button of the keyboard to swap the transmitting channel. |
