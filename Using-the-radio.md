@@ -19,12 +19,16 @@ This wiki page explains how to use the radio, when programmed with the RescueOps
 
 ## Single RX mode
 
-In single reception mode, the radio receives only the communications from one channel. That only channel is shown on the screen. If you ○ push the `PTT` button, the radio transmits to that same channel.
+In single reception mode, the radio receives only the communications from the channel that is shown on the screen.
+
+If you ○ push the `PTT` button, the radio transmits to that same channel.
 
 ![K5_single_RX_desc](https://github.com/user-attachments/assets/ca3fc7e5-847f-492f-8883-c242449117ac)
 
 ## Dual RX mode
 
-In dual reception mode, two channels are shown on the screen. The radio receives the communications from both channels. You can swap the transmitting channel by ● long pushing the `2 A/B` button of the keyboard. If you ○ push the `PTT` button, the radio transmits to the selected channel.
+In dual reception mode, two channels are shown on the screen. The radio receives the communications from both channels.
+
+If you ○ push the `PTT` button, the radio transmits to the selected channel that shows the `►` symbol. You can select the other channel, by ● long pushing the `2 A/B` button of the keyboard. 
 
 ![K5_dual_RX_desc](https://github.com/user-attachments/assets/5065ce57-b3d0-4b51-9edf-3640febc57cc)
