@@ -1,4 +1,4 @@
-Questa pagina wiki spiega come usare la radio, quando programmata con il firmware RescueOps secondo le istruzioni su [questa pagina](Programming-the-radio).
+Questa pagina wiki spiega come usare la radio Quansheng UV-K5, quando programmata con il firmware RescueOps secondo le istruzioni su [questa pagina](Programming-the-radio).
 
 ## Panoramica
 
