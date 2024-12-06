@@ -6,19 +6,19 @@ This wiki page explains how to use the radio, when programmed with the RescueOps
 
 ![K5_desc](https://github.com/user-attachments/assets/82956285-1a2e-4769-957b-cc4be49cff85)
 
-Change channel either by ○ pushing the `^` and `v` button or by setting the channel number with the ○ keyboard buttons.
+Change channel either by ○ pushing the `^` and `v` buttons or by setting the channel number with the ○ keyboard buttons.
 
 Lock the radio keyboard by ● long pushing the `F #♇` button
 
-Charge the radio by inserting it in the desktop cradle, or by plugging it into a 5 Volts USB-C charger.
+Charge the radio battery by inserting it in the desktop cradle, or by plugging it into a 5 Volts USB-C charger.
 
 ## Power boost and flashlight
 
 The right amount of transmitting power is preprogrammed in each radio channel.
 
-If you need more power, ● long push the lateral `F1` button to temporarily rises the radio transmitting power to the maximum.
+If you need more power, ● long push the lateral `F1` button to temporarily rise the radio transmitting power to the maximum.
 
-To switch the flashlight on and cycle between different flash patterns, ○ short push  the lateral `F1` button.
+To switch the flashlight on, and cycle between different flash patterns, ○ short push  the lateral `F1` button.
 
 ## Direct transmission
 
