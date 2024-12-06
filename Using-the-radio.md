@@ -1,43 +1,30 @@
 This wiki page explains how to use the radio, when programmed with the RescueOps firmware according to the instructions on [this page](Programming-the-radio).
 
-## General overview
+## Overview
 
-> Note: ● long push, ○ short push
+> Note: ● long button push, ○ short button push
 
-![K5_desc](https://github.com/user-attachments/assets/82956285-1a2e-4769-957b-cc4be49cff85)
+![K5_desc](https://github.com/user-attachments/assets/9df00eb7-8da4-4d9d-a50f-4b773738ebe9)
 
-Change channel either by ○ pushing the `^` and `v` buttons or by setting the channel number with the ○ keyboard buttons.
+| Action | Howto |
+| :---   | :---  |
+| Charge battery | Insert the radio in the desktop cradle, or plug it into a 5 Volts USB-C charger.|
+| Change channel | Either ○ push the `^` and `v` buttons, or set the channel number with the ○ keyboard buttons.|
+| Lock keyboard  | ● long push the `F # 🗝` button of the keyboard. |
+| Flashlight     | ○ short push  the lateral `F1` button to cycle between flashlight states. |
+| Set TX power boost | ● long push the lateral `F1` button to *temporarily* rise the radio transmitting power to the 5W maximum. After channel change, the setting is reset to the default. |
+| Set direct TX      | If a repeated channel is selected, a `-` or a `+` symbol is displayed under the channel name. If you need to bypass the repeater and have a direct communication, ● long push the lateral `F2` button to *temporarily* set a direct communication without repeater on the selected channel. A `D` symbol appears under the channel name. After channel change, the setting is reset to the default. |
+| Set single or dual RX | ● long push the `M` button to set the radio to *single* or *dual* reception mode. |
+| Swap TX channel | ● long push the `2 A/B` button of the keyboard to swap the transmitting channel. |
 
-Lock the radio keyboard by ● long pushing the `F #♇` button
+## Single RX mode
 
-Charge the radio battery by inserting it in the desktop cradle, or by plugging it into a 5 Volts USB-C charger.
+In single reception mode, the radio receives only the communications from one channel. That only channel is shown on the screen. If you ○ push the `PTT` button, the radio transmits to that same channel.
 
-## Power boost and flashlight
+![K5_single_RX_desc](https://github.com/user-attachments/assets/ca3fc7e5-847f-492f-8883-c242449117ac)
 
-The right amount of transmitting power is preprogrammed in each radio channel.
+## Dual RX mode
 
-If you need more power, ● long push the lateral `F1` button to temporarily rise the radio transmitting power to the maximum.
+In dual reception mode, two channels are shown on the screen. The radio receives the communications from both channels. You can swap the transmitting channel by ● long pushing the `2 A/B` button of the keyboard. If you ○ push the `PTT` button, the radio transmits to the selected channel.
 
-To switch the flashlight on, and cycle between different flash patterns, ○ short push  the lateral `F1` button.
-
-## Direct transmission
-
-When a repeated channel is selected, you see a `-` or a `+` under the channel name.
-
-If you need a direct communication on that channel bypassing the repeater, ● long push the lateral `F2` button to temporarily set a direct communication without repeater.
-
-## Single or dual reception mode
-
-By ● long pushing the `M` button you can set the radio to *single* or *dual* reception mode.
-
-### Single RX mode
-
-In single mode, the radio receives only from one channel. That only channel is shown on the screen. If you ○ push the `PTT` button, the radio transmits to that same channel.
-
-![K5_single_RX](https://github.com/user-attachments/assets/e025c881-e4d5-4d3b-bab6-3eea34cf72f3)
-
-### Dual RX mode
-
-In dual mode, two channels are shown on the screen. The radio receives from both channels. You can swap the transmitting channel by ● long pushing the `2 A/B` button of the keyboard. If you ○ push the `PTT` button, the radio transmits to the selected channel.
-
-![K5_dual_RX](https://github.com/user-attachments/assets/9b6721b8-af15-435b-9d20-187c5c630310)
+![K5_dual_RX_desc](https://github.com/user-attachments/assets/5065ce57-b3d0-4b51-9edf-3640febc57cc)
