@@ -25,6 +25,8 @@ Nella modalità di ricezione singola, la radio riceve solo le comunicazioni da u
 
 ## Modalità RX doppia
 
-Nella modalità di ricezione doppia, due canali sono mostrati sullo schermo. La radio riceve le comunicazioni da entrambi i canali. Puoi scambiare il canale di trasmissione ● premendo a lungo il pulsante `2 A/B` della tastiera. Se ○ premi il pulsante `PTT`, la radio trasmette sul canale selezionato.
+Nella modalità di ricezione doppia, due canali sono mostrati sullo schermo. La radio riceve le comunicazioni da entrambi i canali.
+
+Se ○ premi il pulsante `PTT`, la radio trasmette solo sul canale selezionato che mostra il simbolo `►`. Puoi scambiare il canale di trasmissione ● premendo a lungo il pulsante `2 A/B` della tastiera.
 
 ![K5_dual_RX_desc](https://github.com/user-attachments/assets/5065ce57-b3d0-4b51-9edf-3640febc57cc)
