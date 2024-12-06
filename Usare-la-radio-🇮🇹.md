@@ -11,7 +11,7 @@ Questa pagina wiki spiega come usare la radio, quando programmata con il firmwar
 | Carica la batteria | Inserisci la radio nella base da tavolo o collegala a un caricabatterie USB-C da 5 Volt.|
 | Cambia canale | ○ Premi i pulsanti `^` e `v` o imposta il numero del canale con i ○ pulsanti della tastiera.|
 | Blocca la tastiera | ● premi a lungo il pulsante `F # 🗝` della tastiera. |
-| Torcia elettrica | ○ premi brevemente il pulsante laterale `F1` per passare da uno stato all'altro della torcia. |
+| Torcia | ○ premi brevemente il pulsante laterale `F1` per passare da uno stato all'altro della torcia luminosa. |
 | Aumenta la potenza TX | ● premi a lungo il pulsante laterale `F1` per aumentare *temporaneamente* la potenza di trasmissione radio al massimo di 5 W. Dopo aver cambiato canale, l'impostazione viene ripristinata al valore predefinito. |
 | Imposta TX diretta | Se viene selezionato un canale ripetuto, viene visualizzato un simbolo `-` o `+` sotto il nome del canale. Se devi bypassare il ripetitore e avere una comunicazione diretta, ● premi a lungo il pulsante laterale `F2` per impostare *temporaneamente* una comunicazione diretta senza ripetitore sul canale selezionato. Viene visualizzato un simbolo `D` sotto il nome del canale. Dopo aver cambiato canale, l'impostazione viene ripristinata al valore predefinito. |
 | Imposta RX singola o doppia | ● premi a lungo il pulsante `M` per impostare la radio in modalità di ricezione *singola* o *doppia*. |
