@@ -29,6 +29,6 @@ Se ○ premi il pulsante `PTT`, la radio trasmette su quello stesso canale.
 
 Nella modalità di ricezione doppia, due canali sono mostrati sullo schermo. La radio riceve le comunicazioni da entrambi i canali.
 
-Se ○ premi il pulsante `PTT`, la radio trasmette solo sul canale selezionato, che mostra il simbolo `►`. Puoi selezionare per la trasmissione l'altro canale ● premendo a lungo il pulsante `2 A/B` della tastiera.
+Se ○ premi il pulsante `PTT`, la radio trasmette solo sul canale selezionato, che mostra il simbolo `►`. Puoi selezionare l'altro canale ● premendo a lungo il pulsante `2 A/B` della tastiera.
 
 ![K5_dual_RX_desc](https://github.com/user-attachments/assets/5065ce57-b3d0-4b51-9edf-3640febc57cc)
