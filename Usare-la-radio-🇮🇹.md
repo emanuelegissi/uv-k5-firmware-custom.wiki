@@ -19,7 +19,7 @@ Questa pagina wiki spiega come usare la radio, quando programmata con il firmwar
 
 ## Modalità RX singola
 
-Nella modalità di ricezione singola, la radio riceve le comunicazioni solo dal canale mostrato sullo schermo.
+Nella modalità ricezione singola, la radio riceve le comunicazioni solo dal canale mostrato sullo schermo.
 
 Se ○ premi il pulsante `PTT`, la radio trasmette su quello stesso canale.
 
@@ -27,7 +27,7 @@ Se ○ premi il pulsante `PTT`, la radio trasmette su quello stesso canale.
 
 ## Modalità RX doppia
 
-Nella modalità di ricezione doppia, due canali sono mostrati sullo schermo. La radio riceve le comunicazioni da entrambi i canali.
+Nella modalità ricezione doppia, sullo schermo sono mostrati due canali. La radio riceve le comunicazioni da entrambi i canali.
 
 Se ○ premi il pulsante `PTT`, la radio trasmette solo sul canale selezionato, che mostra il simbolo `►`. Puoi selezionare l'altro canale ● premendo a lungo il pulsante `2 A/B` della tastiera.
 
