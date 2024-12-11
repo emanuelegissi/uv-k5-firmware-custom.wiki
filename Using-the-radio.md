@@ -35,6 +35,6 @@ If you ○ push the `PTT` button, the radio transmits to the selected channel th
 
 ## Battery power saving
 
-After 30 minutes of inactivity the radio enters powersave mode. The screen blinks for 10 seconds, then it is switched off. The red led starts blinking. During powersave mode the radio listen for incoming communications every 2 seconds.
+After 30 minutes of inactivity the radio enters powersave mode. The screen blinks for 10 seconds, then it is switched off. During powersave mode the red led is blinking, and the radio listens for incoming communications every 2 seconds.
 
-The radio exits powersave mode, when you push any button or receive an incoming communication.
+When you push any button or receive an incoming communication, the radio exits the powersave mode.
