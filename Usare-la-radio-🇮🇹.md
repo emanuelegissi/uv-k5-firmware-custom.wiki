@@ -37,4 +37,4 @@ Se ○ premi il pulsante `PTT`, la radio trasmette solo sul canale selezionato, 
 
 Dopo 30 minuti di inattività, la radio entra in modalità risparmio energetico. Lo schermo lampeggia per 10 secondi, quindi si spegne. Durante la modalità risparmio energetico, il led rosso lampeggia e la radio ascolta le comunicazioni in arrivo ogni 2 secondi.
 
-La radio esce dalla modalità risparmio energetico quando si preme un pulsante qualsiasi o si riceve una comunicazione.
+Quando si preme un pulsante qualsiasi o si riceve una comunicazione, la radio esce dalla modalità risparmio energetico.
