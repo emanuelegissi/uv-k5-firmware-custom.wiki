@@ -32,3 +32,9 @@ In dual reception mode, two channels are shown on the screen. The radio receives
 If you ○ push the `PTT` button, the radio transmits to the selected channel that shows the `►` symbol. You can select the other channel, by ● long pushing the `2 A/B` button of the keyboard. 
 
 ![K5_dual_RX_desc](https://github.com/user-attachments/assets/5065ce57-b3d0-4b51-9edf-3640febc57cc)
+
+## Battery power saving
+
+After 30 minutes of inactivity the radio enters powersave mode. The screen blinks for 10 seconds, then it is switched off. The red led starts blinking. During powersave mode the radio listen for incoming communications every 2 seconds.
+
+The radio exits powersave mode, when you push any button or receive an incoming communication.
