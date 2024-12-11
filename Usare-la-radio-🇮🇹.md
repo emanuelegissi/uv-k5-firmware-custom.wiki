@@ -32,3 +32,9 @@ Nella modalità ricezione doppia, sullo schermo sono mostrati due canali. La rad
 Se ○ premi il pulsante `PTT`, la radio trasmette solo sul canale selezionato, che mostra il simbolo `►`. Puoi selezionare l'altro canale ● premendo a lungo il pulsante `2 A/B` della tastiera.
 
 ![K5_dual_RX_desc](https://github.com/user-attachments/assets/5065ce57-b3d0-4b51-9edf-3640febc57cc)
+
+## Risparmio energetico
+
+Dopo 30 minuti di inattività, la radio entra in modalità risparmio energetico. Lo schermo lampeggia per 10 secondi, quindi si spegne. Durante la modalità risparmio energetico, il led rosso lampeggia e la radio ascolta le comunicazioni in arrivo ogni 2 secondi.
+
+La radio esce dalla modalità risparmio energetico quando si preme un pulsante qualsiasi o si riceve una comunicazione.
